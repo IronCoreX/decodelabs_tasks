@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs Intern Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout-container">
+        
+        <header>
+            <nav>
+                <div class="logo">DecodeLabs Dashboard</div>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Progress</a></li>
+                    <li><a href="#">Tasks</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <button class="nav-btn">Sign In</button>
+            </nav>
+        </header>
+
+        <aside>
+            <h2>Dashboard</h2>
+            <ul class="sidebar-menu">
+                <li>🏠 Home</li>
+                <li>📚 Learning Modules</li>
+                <li>💻 Projects</li>
+                <li>📈 Progress</li>
+                <li>⚙ Settings</li>
+            </ul>
+            <button id="themeToggle">🌙 Dark Mode</button>
+        </aside>
+
+        <main>
+            <section class="hero">
+                <div class="hero-left">
+                    <h1>Intern Dashboard</h1>
+                    <p>Track your learning progress, internship tasks, and project milestones in one place.</p>
+                    <div class="hero-buttons">
+                        <button class="primary-btn">View Progress</button>
+                        <button class="secondary-btn">Explore Tasks</button>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <h3>Current Status</h3>
+                    <p>🔥 Tasks Done: <span class="counter" data-target="8">0</span></p>
+                    <p>📚 Modules: <span class="counter" data-target="3">0</span></p>
+                    <p>🚀 Progress: <span class="counter" data-target="75">0</span>%</p>
+                </div>
+            </section>
+
+            <section class="projects">
+                <h2>Recent Tasks</h2>
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h4>Responsive Layout</h4>
+                        <div class="progress-bar"><div class="progress progress1"></div></div>
+                        <span>100%</span>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>JavaScript Events</h4>
+                        <div class="progress-bar"><div class="progress progress2"></div></div>
+                        <span>100%</span>
+                    </article>
+
+                    <article class="project-card">
+                        <h4>Project 1 Submission</h4>
+                        <div class="progress-bar"><div class="progress progress3"></div></div>
+                        <span>75%</span>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Decode Labs Internship. All rights reserved.</p>
+        </footer>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
